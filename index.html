@@ -29,6 +29,9 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--maroon);outline
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px 4px}
 .logo{font:800 30px var(--disp);color:var(--coral);letter-spacing:-.01em;text-shadow:2px 2px 0 var(--ink)}
 .sub{color:var(--mute);margin-left:16px;font-size:14px;font-style:italic}
+.golive{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;font:700 14px var(--body);text-decoration:none;white-space:nowrap}
+.golive:hover{background:var(--coral-d)}
+.golive:focus-visible{outline:2px solid var(--maroon);outline-offset:2px}
 .tag{font-size:12.5px;font-weight:500;color:var(--ink);background:var(--yellow);border-radius:3px;padding:4px 14px;white-space:nowrap}
 .controls{display:flex;align-items:center;gap:16px;padding:8px 24px 14px}
 .play{width:46px;height:46px;border-radius:50%;background:var(--coral);display:grid;place-items:center;flex:none}
@@ -252,7 +255,10 @@ table.et{width:100%;border-collapse:collapse;margin:2px 0}
 <div class="app">
   <header class="top">
     <div><span class="logo">Chorus ER</span><span class="sub">Case replay: massive PE with cardiac arrest, synced to video</span></div>
-    <div class="tag">Simulation video · synthetic patient · chart fields drafted from captions</div>
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end">
+      <div class="tag">Simulation video · synthetic patient · chart fields drafted from captions</div>
+      <a class="golive" href="live.html">Open live demo <span aria-hidden="true">→</span></a>
+    </div>
   </header>
 
   <div class="controls">
